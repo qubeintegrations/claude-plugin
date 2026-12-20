@@ -1,0 +1,20 @@
+{
+  "name": "qubesync",
+  "version": "0.1.0",
+  "description": "QuickBooks Desktop integration help from QuBe Sync: every QuickBooks operation, request and webhook through its MCP server, plus a skill that audits a QuBe Sync integration against its integration rules.",
+  "author": {
+    "name": "QuBe Sync",
+    "url": "https://qubesync.com"
+  },
+  "homepage": "https://docs.qubesync.com/mcp-server",
+  "repository": "https://github.com/qubeintegrations/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "quickbooks",
+    "quickbooks-desktop",
+    "qbxml",
+    "mcp",
+    "integration"
+  ],
+  "privacyPolicyUrl": "https://qubesync.com/privacy-policy"
+}

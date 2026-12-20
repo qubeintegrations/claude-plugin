@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "qubesync": { "type": "http", "url": "https://qubesync.com/mcp" }
+  }
+}

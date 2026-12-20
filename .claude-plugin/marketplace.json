@@ -1,0 +1,14 @@
+{
+  "name": "qubesync",
+  "owner": { "name": "QuBe Sync", "url": "https://qubesync.com" },
+  "metadata": { "description": "QuBe Sync's plugins for building QuickBooks Desktop integrations." },
+  "plugins": [
+    {
+      "name": "qubesync",
+      "source": "./plugins/qubesync",
+      "description": "QuickBooks Desktop integration help from QuBe Sync: its MCP server and an integration audit skill.",
+      "category": "development",
+      "homepage": "https://docs.qubesync.com/mcp-server"
+    }
+  ]
+}
